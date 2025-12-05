@@ -1,0 +1,34 @@
+{
+  "name": "web-dev-prjs/wp-plugin-boilerplate",
+  "description": "WPB (abbreviation of “WordPress-plugin-boilerplate”) is a WordPress plugin boilerplate with the developmental purpose of any other WordPress plugin in less time.",
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "boilerplate",
+    "starter",
+    "development"
+  ],
+  "homepage": "https://github.com/web-dev-prjs/wp-plugin-boilerplate",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "omid-hosseini",
+      "email": "web-dev-prjs@gmail.com",
+      "homepage": "https://web-dev-prjs.com",
+      "role": "Founder, Developer"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": ">=8.0",
+    "php-di/php-di": "^7.0"
+  },
+  "suggest": {},
+  "autoload": {
+    "psr-4": {
+      "WPB\\": "./includes"
+    },
+    "files": []
+  }
+}
